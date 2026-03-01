@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+<title>CinéFan : Célébrités</title>
+
+<header>
+  <h1 style="text-align:center"> CinéFan </h1>
+  <h2 style="text-align:center"> Célébrités </h2>
+</header>
+
+<nav style="text-align:center; background-color:LightGray">
+  <a href="accueil">Accueil</a> -
+  <a href="celebrites">Célébrités</a> -
+  <a href="oeuvrescine">Oeuvres cinématographique</a>
+  <a href="creation">Crée ta propre fiche !</a> 
+</nav>
+
+<p>Liste des célébrités</p>
+
+<table>
+{% for celeb in clist %}
+<tr>
+  <td> 
+    <a href = {{url_for('celebrfiche', cid = celeb.id_pers)}}>{{celeb.prenom}} {{celeb.nom}}</a>
+    
+  </td>
+  <td>
+	Par {{celeb.pfiche}}
+  </td>
+</tr>
+{% endfor %}
+
+</table>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html>
+<title>CinéFan : Création de fiche d'oeuvre cinématographique</title>
+
+<header>
+  <h1 style="text-align:center"> CinéFan </h1>
+  <h2 style="text-align:center"> Création de fiche d'oeuvre cinématographique</h2>
+</header>
+
+<nav style="text-align:center; background-color:LightGray">
+  <a href="accueil">Accueil</a> -
+  <a href="celebrites">Célébrités</a> -
+  <a href="oeuvrescine">Oeuvres cinématographique</a>
+  <a href="creation">Crée ta propre fiche !</a> 
+</nav>
+
+<form method = "post" action = "creation_oeuvre">
+
+	
+	<p> Nom de l'oeuvre : <input type = "text" name = "nom_oeu"> 
+	
+	<br> <label for="Aoc">Type de l'oeuvre :</label>
+  <select id="type_oeu" name="type_oeu">
+    <option value="serie"> Série </option>
+    <option value="film"> Film </option>
+    <option value="serie de film"> Série de film </option>
+    <option value="spin-off"> Spin-off </option>
+  </select>	 
+	
+	<p> L'oeuvre a-t-elle été transformé / est-elle la transformation d'une autre oeuvre ? 
+	<input type="radio" name="estrans" value="oui" id = "oui">
+    <label for = "oui"> OUI </label> 
+    <input type="radio" name="estrans" value="non" id = "non">
+    <label for = "non"> NON </label>
+     
+    <br> Si oui, de quelle oeuvre : <input type = "text" name = "trans_oeu">
+    
+    <p>Date de parution : <input type = "date" name = "date" id = "date">
+  
+  <p> Si votre fiche concerne une série, un spin-off ou une série de film, veuillez indiquer la date de chaque volet ou premier episode de chaque saison :
+  <br> <input type = "date" name = "date_sv"> <input type = "date" name = "date_sv"> <input type = "date" name = "date_sv"> <input type = "date" name = "date_sv"> <input type = "date" name = "date_sv"> <input type = "date" name = "date_sv"> 
+  <br> <input type = "date" name = "date_sv"> <input type = "date" name = "date_sv"> <input type = "date" name = "date_sv"> <input type = "date" name = "date_sv"> <input type = "date" name = "date_sv"> <input type = "date" name = "date_sv"> 
+  
+  <p> Enfin, indiquez le(s) genre(s) de l'oeuvre (si il y en a plusieurs, veuillez les séparer par des virgules) : <input type = "text" name = "genre">
+		
+	<p> <input type="submit" value="Créer la fiche"> 
+</form>
+

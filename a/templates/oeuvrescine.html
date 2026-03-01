@@ -1,0 +1,31 @@
+<!doctype html>
+<title>Cinéfan : Oeuvres cinématographiques </title>
+
+<header>
+  <h1 style="text-align:center"> CinéFan </h1>
+  <h2 style="text-align:center"> Oeuvres cinématographiques </h2>
+</header>
+
+<nav style="text-align:center; background-color:LightGray">
+  <a href="accueil">Accueil</a> -
+  <a href="celebrites">Célébrités</a> -
+  <a href="oeuvrescine">Oeuvres cinématographiques</a>
+  <a href="creation">Crée ta propre fiche !</a> 
+</nav>
+
+<p>Liste des oeuvres cinématographiques</p>
+
+<table>
+{% for oeuvre in olist %}
+<tr>
+  <td> 
+    <a href = {{url_for('oeuvrefiche', oid = oeuvre.id_oc)}}>{{oeuvre.type}} : {{oeuvre.nom}}</a>
+    
+  </td>
+  <td>
+	Par {{oeuvre.ofiche}}
+  </td>
+</tr>
+{% endfor %}
+
+</table>

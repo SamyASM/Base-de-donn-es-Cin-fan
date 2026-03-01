@@ -1,0 +1,48 @@
+<!doctype html>
+<title>Célébrités : {{pinfos.prenom}} {{pinfos.nom}} </title>
+
+<header>
+  <h1 style="text-align:center"> CinéFan </h1>
+  <h2 style="text-align:center"> {{pinfos.prenom}} {{pinfos.nom}}  </h2>
+</header>
+
+<nav style="text-align:center; background-color:LightGray">
+  <a href="accueil">Accueil</a> -
+  <a href="celebrites">Célébrités</a> -
+  <a href="oeuvrescine">Oeuvres cinématographiques</a>
+  <a href="creation">Crée ta propre fiche !</a> 
+</nav>
+
+<p>Fiche crée par {{pinfos.pfiche}} :</p>
+
+<p>NOM : {{pinfos.nom}}
+
+<br> PRENOM : {{pinfos.prenom}}
+
+<p>{% if len(acinfo) =! 0 %}
+	 {%for acteur in acinfos %}
+		<br>A joué dans {{acteur.oeuvre_cine.nom}} ({{acteur.oeuvre_cine.type}})
+		 {% if {{acteur.personnage}} =! None %}
+		    <br>Son rôle était : {{acteur.personnage}}
+
+
+
+<p>{% if len(reainfo) =! 0 %}
+	 {%for realise in reainfos %}
+		<br>A réalisé {{realise.oeuvre_cine.nom}} ({{realise.oeuvre_cine.type}})
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

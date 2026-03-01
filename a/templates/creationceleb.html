@@ -1,0 +1,54 @@
+<!doctype html>
+<html>
+<title>CinéFan : Création de fiche de célébrité</title>
+
+<header>
+  <h1 style="text-align:center"> CinéFan </h1>
+  <h2 style="text-align:center"> Création de fiche de célébrité</h2>
+</header>
+
+<nav style="text-align:center; background-color:LightGray">
+  <a href="accueil">Accueil</a> -
+  <a href="celebrites">Célébrités</a> -
+  <a href="oeuvrescine">Oeuvres cinématographique</a>
+  <a href="creation">Crée ta propre fiche !</a> 
+</nav>
+
+<form method = "post" action = "creation_celeb">
+
+	
+	<p> Nom de la célébrité : <input type = "text" name = "nom_cel"> 
+	
+	<br> Prénom de la célébrité : <input type = "text" name = "prenom_cel"> 
+	
+	<p> Si votre célébrité a joué dans une oeuvre, indiquez le nom, le type et la date de l'oeuvre ainsi que le rôle qu'elle incarne :
+	<br> Nom de l'oeuvre : <input type = "text" name = "Aoc">	
+	
+	<label for="Aoc">Type  :</label>
+  <select id="Aoc" name="Aoc">
+    <option value="serie"> Série </option>
+    <option value="film"> Film </option>
+    <option value="serie de film"> Série de film </option>
+    <option value="spin-off"> Spin-off </option>
+  </select>	
+  
+  Date de parution : <input type = "date" name = "dateac" id = "dateac">
+  
+		Rôle : <input type = "text" name = "perso">
+    
+    
+    <p> Si votre célébrité a réalisé une  oeuvre, indiquez le nom, le type et la date de l'oeuvre. Dans le cas d'une série, si le réalisateur n'a pas réalisé toutes les saisons, veuillez indiquer les numéros de saison realisés :
+    
+    <br> Nom de l'oeuvre : <input type = "text" name = "Roc">	<label for="Roc">Type  :</label>
+  <select id="Roc" name="Roc">
+    <option value="serie"> Série </option>
+    <option value="film"> Film </option>
+    <option value="serie de film"> Série de film </option>
+    <option value="spin off"> Spin-off </option>
+  </select>	
+  
+  Date de parution : <input type = "date" name = "daterea" id = "daterea">
+    
+	<p> <input type="submit" value="Créer la fiche"> 
+</form>
+

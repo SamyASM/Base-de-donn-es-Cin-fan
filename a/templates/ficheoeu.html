@@ -1,0 +1,36 @@
+<!doctype html>
+<title>Oeuvre cinématographique </title>
+
+<header>
+  <h1 style="text-align:center"> CinéFan </h1>
+  <h2 style="text-align:center">  {{oinfos[0].oeuvre_cine.nom}}  </h2>
+</header>
+
+<nav style="text-align:center; background-color:LightGray">
+  <a href="accueil">Accueil</a> -
+  <a href="celebrites">Célébrités</a> -
+  <a href="oeuvrescine">Oeuvres cinématographiques</a>
+  <a href="creation">Crée ta propre fiche !</a> 
+</nav>
+
+<p>Fiche crée par {{oinfos[0].ofiche}} :</p>
+
+<p>NOM : {{oinfos[0].oeuvre_cine.nom}}
+
+<br> TYPE : {{oinfos[0].type}}
+<p>Le(s) genre(s) de l'oeuvre sont:
+{% for genre in genres %}
+	<br>{{genre.classe.nom}}
+{% endfor %}
+
+{% if len(oinfos) == 1  %}
+<p>DATE :{{oinfos[0].date_sv}}</p>
+{% endif %}
+
+{%if len(oinfos) > 1  %}
+<p>DATE DE CHAQUE VOLET/SAISON :
+{% for date in oinfos %}
+	<br>{{date.date_sv}}
+
+{% endfor %}
+{% endif %}
